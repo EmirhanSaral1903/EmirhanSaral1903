@@ -13,6 +13,10 @@ I am an undergraduate student in Geomatics Engineering at Gebze Technical Univer
 
 | Project | What it does | Stack |
 |---|---|---|
+| [Sentinel-1 SAR Ship Detection](https://github.com/EmirhanSaral1903/Sentinel1_SAR_Gemi_Tespiti) | Calibration, CFAR detection, range-Doppler geocoding and AIS matching, written without SAR libraries. Results so far are on synthetic scenes. | Python · C++ |
+| [Pulse-Doppler Radar and Multi-Target Tracking](https://github.com/EmirhanSaral1903/PulseDoppler_Radar_Coklu_Hedef_Takibi) | A simulated radar chain from raw echo to confirmed track: matched filter, MTI, CFAR, EKF/IMM with GNN/JPDA. | C++17 · Eigen |
+| [UAV Target Geolocation](https://github.com/EmirhanSaral1903/IHA_Hedef_Tespiti_ve_Geolokasyonu) | Projects a detected pixel to the ground with collinearity equations and a DEM, then propagates the uncertainty. Tested on synthetic data. | Python · OpenCV |
+| [Hyperspectral Target and Anomaly Detection](https://github.com/EmirhanSaral1903/hyperspectral-target-anomaly-detection) | Endmember extraction, unmixing, target and anomaly detection, with readers for AVIRIS, EnMAP and CRISM data. | Python · NumPy |
 | [Machine Learning for Remote Sensing](https://github.com/EmirhanSaral1903/ML) | Mars crater detection, rover terrain segmentation and SAR flood mapping, each compared with a classical baseline. | Python · PyTorch |
 | [Rocket Landing Simulation](https://github.com/EmirhanSaral1903/rockets) | 2D and 6-DOF landing under wind and sensor noise, comparing PID, convex optimization (G-FOLD) and reinforcement learning. | Python |
 
